@@ -1,0 +1,2 @@
+sensitive_attribute,positive_class,accuracy,demographic_parity_difference,demographic_parity_ratio
+age,yes,0.9830508474576272,1.0,0.0
